@@ -1,0 +1,52 @@
+---
+- name: BGP Automatic Recovery
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  tasks:
+    - name: Periksa konfigurasi BGP
+      ansible.builtin.command:
+        argv:
+          - docker
+          - exec
+          - clab-ojan-fabric-leaf2
+          - vtysh
+          - "-c"
+          - "show running-config"
+      register: config
+      changed_when: false
+
+    - name: Pulihkan prefix BGP
+      ansible.builtin.command:
+        argv:
+          - docker
+          - exec
+          - clab-ojan-fabric-leaf2
+          - vtysh
+          - "-c"
+          - "configure terminal"
+          - "-c"
+          - "router bgp 65102"
+          - "-c"
+          - "address-family ipv4 unicast"
+          - "-c"
+          - "network 192.168.20.0/24"
+      when: "'network 192.168.20.0/24' not in (config.stdout_lines | map('trim') | list)"
+
+    - name: Periksa konfigurasi akhir
+      ansible.builtin.command:
+        argv:
+          - docker
+          - exec
+          - clab-ojan-fabric-leaf2
+          - vtysh
+          - "-c"
+          - "show running-config"
+      register: final_config
+      changed_when: false
+
+    - name: Validasi prefix BGP
+      ansible.builtin.assert:
+        that:
+          - "'network 192.168.20.0/24' in (final_config.stdout_lines | map('trim') | list)"

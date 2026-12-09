@@ -1,0 +1,51 @@
+=== OJAN CLOSED-LOOP DEMO ===
+
+=== 1. LLAMA MEMBUAT INTENT ===
+=== HASIL AI OJAN ===
+{
+  "source": "client1",
+  "destination": "client2",
+  "protocol": "ICMP",
+  "required_reachability": true
+}
+STATUS: VALID
+Tersimpan: llm_intent.json
+
+=== 2. VERIFIKASI AWAL ===
+=== VERIFIKASI INTENT DARI AI ===
+Source: client1
+Destination: client2
+Reachability: PASS
+=== VERIFIKASI FABRIC 6 NODE ===
+Rute BGP ke client2: PASS
+BGP 10.0.11.2 Established / AS 65001: PASS
+BGP 10.0.12.2 Established / AS 65002: PASS
+Ping client1 ke client2: PASS
+HASIL AKHIR: PASS
+HASIL AKHIR AI VERIFICATION: PASS
+
+=== 3. SIMULASI GANGGUAN DAN ROLLBACK ===
+Kondisi awal: PASS
+Simulasi: hentikan iklan rute client2 di leaf2
+FAIL terdeteksi: True
+Rollback: kembalikan iklan rute client2 di leaf2
+PASS setelah rollback: True
+HASIL: BERHASIL
+
+=== 4. VERIFIKASI AKHIR ===
+=== VERIFIKASI INTENT DARI AI ===
+Source: client1
+Destination: client2
+Reachability: PASS
+=== VERIFIKASI FABRIC 6 NODE ===
+Rute BGP ke client2: PASS
+BGP 10.0.11.2 Established / AS 65001: PASS
+BGP 10.0.12.2 Established / AS 65002: PASS
+Ping client1 ke client2: PASS
+HASIL AKHIR: PASS
+HASIL AKHIR AI VERIFICATION: PASS
+
+Waktu total: 15.995 detik
+Catatan: waktu total program, bukan downtime jaringan.
+HASIL CLOSED-LOOP DEMO: PASS
+

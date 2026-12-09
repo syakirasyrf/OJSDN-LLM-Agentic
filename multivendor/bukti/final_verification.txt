@@ -1,0 +1,20 @@
+=== MULTI-VENDOR VERIFIER ===
+spine1 [FRR]: BGP 2/2
+spine2 [Nokia]: BGP 2/2
+leaf1 [FRR]: BGP 2/2
+leaf2 [FRR]: BGP 2/2
+LINK leaf1 <-> spine1: UP
+ssl_target_name_override is applied, should be used for testing only!
+gNMI Nokia ethernet-1/1: ['up']
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+ssl_target_name_override is applied, should be used for testing only!
+gNMI Nokia ethernet-1/2: ['up']
+LINK leaf2 <-> spine2: UP
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+BGP: PASS
+Reachability: PASS
+STATE: HEALTHY
+Laporan tersimpan: /home/syakira/ojan-fabric-6node/multivendor/verifier_report.json

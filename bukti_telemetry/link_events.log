@@ -1,0 +1,12 @@
+=== EVENT TELEMETRY LEAF1 ===
+Memantau perubahan link router...
+Tekan Ctrl+C untuk berhenti
+2026-12-04T08:07:46.947 [2026-12-04T08:07:46.945654] 22: eth1@if21: <BROADCAST,MULTICAST> mtu 9500 qdisc noqueue state DOWN group default
+2026-12-04T08:07:46.947 link/ether aa:c1:ab:dc:80:85 brd ff:ff:ff:ff:ff:ff link-netns clab-ojan-fabric-spine1
+2026-12-04T08:07:46.947 altname clab-o-b53bd494e6225766
+2026-12-04T08:07:50.008 [2026-12-04T08:07:50.008208] 22: eth1@if21: <NO-CARRIER,BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9500 qdisc noqueue state DOWN group default
+2026-12-04T08:07:50.008 link/ether aa:c1:ab:dc:80:85 brd ff:ff:ff:ff:ff:ff link-netns clab-ojan-fabric-spine1
+2026-12-04T08:07:50.008 altname clab-o-b53bd494e6225766
+2026-12-04T08:07:50.008 [2026-12-04T08:07:50.008660] 22: eth1@if21: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9500 qdisc noqueue state UP group default
+2026-12-04T08:07:50.008 link/ether aa:c1:ab:dc:80:85 brd ff:ff:ff:ff:ff:ff link-netns clab-ojan-fabric-spine1
+2026-12-04T08:07:50.008 altname clab-o-b53bd494e6225766

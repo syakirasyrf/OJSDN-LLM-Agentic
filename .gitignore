@@ -1,0 +1,50 @@
+# Python environment
+.venv*/
+venv/
+__pycache__/
+*.pyc
+
+# Containerlab runtime
+clab-*/
+**/clab-*/
+
+# Backup
+backup/
+backups/
+*.bak
+*.backup.*
+*.tar
+*.tar.gz
+*.zip
+*.vhdx
+FINAL-OJSDN/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+*.wfw
+id_rsa*
+id_ed25519*
+spine2-nokia.json
+
+# External repository
+/referensi_yang/openconfig-public/
+
+# Local security files
+*.pfx
+*.p12
+*.crt
+
+# External repository
+/referensi_yang/openconfig-public/
+
+# Local security files
+*.pfx
+*.p12
+*.crt
+
+# Unreviewed binary evidence
+*.pcap
+*.parquet

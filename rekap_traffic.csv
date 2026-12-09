@@ -1,0 +1,12 @@
+kondisi,target_mbps,delay_buatan_ms,loss_buatan_pct,throughput_mbps,jitter_ms,loss_aktual_pct
+Normal,100,0,0,100.0,0.105,0.0
+Normal,200,0,0,200.0,0.056,0.0
+Normal,300,0,0,300.0,0.037,0.0
+Normal,400,0,0,400.0,0.1,0.0
+Normal,500,0,0,500.0,0.035,0.0
+Gangguan,100,50,5,94.725,0.2341,4.791
+Gangguan,100,75,10,89.226,0.2322,10.097
+Gangguan,100,100,20,79.77,0.0976,19.423
+Gangguan,500,50,5,471.576,0.1017,5.207
+Gangguan,500,75,10,445.555,0.0713,10.211
+Gangguan,500,100,20,381.033,0.0974,20.547

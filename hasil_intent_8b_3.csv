@@ -1,0 +1,52 @@
+id,instruction,expected,actual,status,duration_s,log
+1,"Dari client1 ke client2, lakukan ping dengan latency maksimal 5 ms dan packet loss maksimal 0%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}",PASS,88.928,"=== OPTIMIZED DYNAMIC INTENT ===
+Masukkan instruksi jaringan:
+> 
+Mengirim instruksi ke Llama 3.2...
+
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5,
+  ""max_packet_loss_pct"": 0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+2,"Lakukan ping dari client2 menuju client1, latency tidak lebih dari 5 ms dan packet loss maksimal 0%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}",PASS,18.208,"=== OPTIMIZED DYNAMIC INTENT ===
+Masukkan instruksi jaringan:
+> 
+Mengirim instruksi ke Llama 3.2...
+
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5,
+  ""max_packet_loss_pct"": 0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+3,Pastikan client1 bisa ping client2 dengan latency maksimal 5 ms dan packet loss hingga 0%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}",PASS,16.507,"=== OPTIMIZED DYNAMIC INTENT ===
+Masukkan instruksi jaringan:
+> 
+Mengirim instruksi ke Llama 3.2...
+
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5,
+  ""max_packet_loss_pct"": 0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"

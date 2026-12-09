@@ -1,0 +1,10 @@
+method,fault,trial,received,lost,downtime_estimated_s,status
+Agent,link,1,66,0,0.0,PASS
+Agent,link,2,65,0,0.0,PASS
+Agent,link,3,63,0,0.0,PASS
+Agent,prefix,1,52,23,4.6,PASS
+Agent,prefix,2,52,22,4.4,PASS
+Agent,prefix,3,52,22,4.4,PASS
+Ansible,prefix,1,60,30,6.0,PASS
+Ansible,prefix,2,62,23,4.6,PASS
+Ansible,prefix,3,63,23,4.6,PASS

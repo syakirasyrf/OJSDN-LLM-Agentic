@@ -1,0 +1,1102 @@
+[
+  {
+    "instruction": "Dari client1 ke client2, lakukan ping dengan latency maksimal 5 ms dan packet loss maksimal 0%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 5,
+      "max_packet_loss_pct": 0
+    }
+  },
+  {
+    "instruction": "Lakukan ping dari client2 menuju client1, latency tidak lebih dari 5 ms dan packet loss maksimal 0%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 5,
+      "max_packet_loss_pct": 0
+    }
+  },
+  {
+    "instruction": "Pastikan client1 bisa ping client2 dengan latency maksimal 5 ms dan packet loss hingga 0%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 5,
+      "max_packet_loss_pct": 0
+    }
+  },
+  {
+    "instruction": "Uji ping client2 ke client1 dengan latensi maksimal 5 ms dan packet loss maksimal 0%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 5,
+      "max_packet_loss_pct": 0
+    }
+  },
+  {
+    "instruction": "Jaga koneksi ping dari client1 ke client2, latency maksimal 5 ms dan packet loss maksimal 0%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 5,
+      "max_packet_loss_pct": 0
+    }
+  },
+  {
+    "instruction": "Periksa ping antara client2 dan client1, latency maksimal 5 ms dan packet loss maksimal 0%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 5,
+      "max_packet_loss_pct": 0
+    }
+  },
+  {
+    "instruction": "Koneksi ping dari client1 ke client2 harus memiliki latency maksimal 5 ms dan packet loss maksimal 0%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 5,
+      "max_packet_loss_pct": 0
+    }
+  },
+  {
+    "instruction": "Verifikasi ping client2 menuju client1 dengan latency maksimal 5 ms dan packet loss maksimal 0%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 5,
+      "max_packet_loss_pct": 0
+    }
+  },
+  {
+    "instruction": "Pastikan ping dari client1 ke client2 memenuhi latensi maksimal 5 ms dan packet loss maksimal 0%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 5,
+      "max_packet_loss_pct": 0
+    }
+  },
+  {
+    "instruction": "Monitor ping dari client2 menuju client1, latency maksimal 5 ms dan packet loss maksimal 0%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 5,
+      "max_packet_loss_pct": 0
+    }
+  },
+  {
+    "instruction": "Dari client2 ke client1, lakukan ping dengan latency maksimal 10 ms dan packet loss maksimal 1%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 10,
+      "max_packet_loss_pct": 1
+    }
+  },
+  {
+    "instruction": "Lakukan ping dari client1 menuju client2, latency tidak lebih dari 10 ms dan packet loss maksimal 1%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 10,
+      "max_packet_loss_pct": 1
+    }
+  },
+  {
+    "instruction": "Pastikan client2 bisa ping client1 dengan latency maksimal 10 ms dan packet loss hingga 1%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 10,
+      "max_packet_loss_pct": 1
+    }
+  },
+  {
+    "instruction": "Uji ping client1 ke client2 dengan latensi maksimal 10 ms dan packet loss maksimal 1%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 10,
+      "max_packet_loss_pct": 1
+    }
+  },
+  {
+    "instruction": "Jaga koneksi ping dari client2 ke client1, latency maksimal 10 ms dan packet loss maksimal 1%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 10,
+      "max_packet_loss_pct": 1
+    }
+  },
+  {
+    "instruction": "Periksa ping antara client1 dan client2, latency maksimal 10 ms dan packet loss maksimal 1%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 10,
+      "max_packet_loss_pct": 1
+    }
+  },
+  {
+    "instruction": "Koneksi ping dari client2 ke client1 harus memiliki latency maksimal 10 ms dan packet loss maksimal 1%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 10,
+      "max_packet_loss_pct": 1
+    }
+  },
+  {
+    "instruction": "Verifikasi ping client1 menuju client2 dengan latency maksimal 10 ms dan packet loss maksimal 1%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 10,
+      "max_packet_loss_pct": 1
+    }
+  },
+  {
+    "instruction": "Pastikan ping dari client2 ke client1 memenuhi latensi maksimal 10 ms dan packet loss maksimal 1%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 10,
+      "max_packet_loss_pct": 1
+    }
+  },
+  {
+    "instruction": "Monitor ping dari client1 menuju client2, latency maksimal 10 ms dan packet loss maksimal 1%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 10,
+      "max_packet_loss_pct": 1
+    }
+  },
+  {
+    "instruction": "Dari client1 ke client2, lakukan ping dengan latency maksimal 15 ms dan packet loss maksimal 2%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 15,
+      "max_packet_loss_pct": 2
+    }
+  },
+  {
+    "instruction": "Lakukan ping dari client2 menuju client1, latency tidak lebih dari 15 ms dan packet loss maksimal 2%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 15,
+      "max_packet_loss_pct": 2
+    }
+  },
+  {
+    "instruction": "Pastikan client1 bisa ping client2 dengan latency maksimal 15 ms dan packet loss hingga 2%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 15,
+      "max_packet_loss_pct": 2
+    }
+  },
+  {
+    "instruction": "Uji ping client2 ke client1 dengan latensi maksimal 15 ms dan packet loss maksimal 2%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 15,
+      "max_packet_loss_pct": 2
+    }
+  },
+  {
+    "instruction": "Jaga koneksi ping dari client1 ke client2, latency maksimal 15 ms dan packet loss maksimal 2%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 15,
+      "max_packet_loss_pct": 2
+    }
+  },
+  {
+    "instruction": "Periksa ping antara client2 dan client1, latency maksimal 15 ms dan packet loss maksimal 2%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 15,
+      "max_packet_loss_pct": 2
+    }
+  },
+  {
+    "instruction": "Koneksi ping dari client1 ke client2 harus memiliki latency maksimal 15 ms dan packet loss maksimal 2%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 15,
+      "max_packet_loss_pct": 2
+    }
+  },
+  {
+    "instruction": "Verifikasi ping client2 menuju client1 dengan latency maksimal 15 ms dan packet loss maksimal 2%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 15,
+      "max_packet_loss_pct": 2
+    }
+  },
+  {
+    "instruction": "Pastikan ping dari client1 ke client2 memenuhi latensi maksimal 15 ms dan packet loss maksimal 2%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 15,
+      "max_packet_loss_pct": 2
+    }
+  },
+  {
+    "instruction": "Monitor ping dari client2 menuju client1, latency maksimal 15 ms dan packet loss maksimal 2%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 15,
+      "max_packet_loss_pct": 2
+    }
+  },
+  {
+    "instruction": "Dari client2 ke client1, lakukan ping dengan latency maksimal 20 ms dan packet loss maksimal 3%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 20,
+      "max_packet_loss_pct": 3
+    }
+  },
+  {
+    "instruction": "Lakukan ping dari client1 menuju client2, latency tidak lebih dari 20 ms dan packet loss maksimal 3%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 20,
+      "max_packet_loss_pct": 3
+    }
+  },
+  {
+    "instruction": "Pastikan client2 bisa ping client1 dengan latency maksimal 20 ms dan packet loss hingga 3%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 20,
+      "max_packet_loss_pct": 3
+    }
+  },
+  {
+    "instruction": "Uji ping client1 ke client2 dengan latensi maksimal 20 ms dan packet loss maksimal 3%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 20,
+      "max_packet_loss_pct": 3
+    }
+  },
+  {
+    "instruction": "Jaga koneksi ping dari client2 ke client1, latency maksimal 20 ms dan packet loss maksimal 3%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 20,
+      "max_packet_loss_pct": 3
+    }
+  },
+  {
+    "instruction": "Periksa ping antara client1 dan client2, latency maksimal 20 ms dan packet loss maksimal 3%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 20,
+      "max_packet_loss_pct": 3
+    }
+  },
+  {
+    "instruction": "Koneksi ping dari client2 ke client1 harus memiliki latency maksimal 20 ms dan packet loss maksimal 3%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 20,
+      "max_packet_loss_pct": 3
+    }
+  },
+  {
+    "instruction": "Verifikasi ping client1 menuju client2 dengan latency maksimal 20 ms dan packet loss maksimal 3%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 20,
+      "max_packet_loss_pct": 3
+    }
+  },
+  {
+    "instruction": "Pastikan ping dari client2 ke client1 memenuhi latensi maksimal 20 ms dan packet loss maksimal 3%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 20,
+      "max_packet_loss_pct": 3
+    }
+  },
+  {
+    "instruction": "Monitor ping dari client1 menuju client2, latency maksimal 20 ms dan packet loss maksimal 3%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 20,
+      "max_packet_loss_pct": 3
+    }
+  },
+  {
+    "instruction": "Dari client1 ke client2, lakukan ping dengan latency maksimal 25 ms dan packet loss maksimal 5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 25,
+      "max_packet_loss_pct": 5
+    }
+  },
+  {
+    "instruction": "Lakukan ping dari client2 menuju client1, latency tidak lebih dari 25 ms dan packet loss maksimal 5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 25,
+      "max_packet_loss_pct": 5
+    }
+  },
+  {
+    "instruction": "Pastikan client1 bisa ping client2 dengan latency maksimal 25 ms dan packet loss hingga 5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 25,
+      "max_packet_loss_pct": 5
+    }
+  },
+  {
+    "instruction": "Uji ping client2 ke client1 dengan latensi maksimal 25 ms dan packet loss maksimal 5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 25,
+      "max_packet_loss_pct": 5
+    }
+  },
+  {
+    "instruction": "Jaga koneksi ping dari client1 ke client2, latency maksimal 25 ms dan packet loss maksimal 5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 25,
+      "max_packet_loss_pct": 5
+    }
+  },
+  {
+    "instruction": "Periksa ping antara client2 dan client1, latency maksimal 25 ms dan packet loss maksimal 5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 25,
+      "max_packet_loss_pct": 5
+    }
+  },
+  {
+    "instruction": "Koneksi ping dari client1 ke client2 harus memiliki latency maksimal 25 ms dan packet loss maksimal 5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 25,
+      "max_packet_loss_pct": 5
+    }
+  },
+  {
+    "instruction": "Verifikasi ping client2 menuju client1 dengan latency maksimal 25 ms dan packet loss maksimal 5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 25,
+      "max_packet_loss_pct": 5
+    }
+  },
+  {
+    "instruction": "Pastikan ping dari client1 ke client2 memenuhi latensi maksimal 25 ms dan packet loss maksimal 5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 25,
+      "max_packet_loss_pct": 5
+    }
+  },
+  {
+    "instruction": "Monitor ping dari client2 menuju client1, latency maksimal 25 ms dan packet loss maksimal 5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 25,
+      "max_packet_loss_pct": 5
+    }
+  },
+  {
+    "instruction": "Dari client2 ke client1, lakukan ping dengan latency maksimal 30 ms dan packet loss maksimal 0.5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 30,
+      "max_packet_loss_pct": 0.5
+    }
+  },
+  {
+    "instruction": "Lakukan ping dari client1 menuju client2, latency tidak lebih dari 30 ms dan packet loss maksimal 0.5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 30,
+      "max_packet_loss_pct": 0.5
+    }
+  },
+  {
+    "instruction": "Pastikan client2 bisa ping client1 dengan latency maksimal 30 ms dan packet loss hingga 0.5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 30,
+      "max_packet_loss_pct": 0.5
+    }
+  },
+  {
+    "instruction": "Uji ping client1 ke client2 dengan latensi maksimal 30 ms dan packet loss maksimal 0.5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 30,
+      "max_packet_loss_pct": 0.5
+    }
+  },
+  {
+    "instruction": "Jaga koneksi ping dari client2 ke client1, latency maksimal 30 ms dan packet loss maksimal 0.5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 30,
+      "max_packet_loss_pct": 0.5
+    }
+  },
+  {
+    "instruction": "Periksa ping antara client1 dan client2, latency maksimal 30 ms dan packet loss maksimal 0.5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 30,
+      "max_packet_loss_pct": 0.5
+    }
+  },
+  {
+    "instruction": "Koneksi ping dari client2 ke client1 harus memiliki latency maksimal 30 ms dan packet loss maksimal 0.5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 30,
+      "max_packet_loss_pct": 0.5
+    }
+  },
+  {
+    "instruction": "Verifikasi ping client1 menuju client2 dengan latency maksimal 30 ms dan packet loss maksimal 0.5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 30,
+      "max_packet_loss_pct": 0.5
+    }
+  },
+  {
+    "instruction": "Pastikan ping dari client2 ke client1 memenuhi latensi maksimal 30 ms dan packet loss maksimal 0.5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 30,
+      "max_packet_loss_pct": 0.5
+    }
+  },
+  {
+    "instruction": "Monitor ping dari client1 menuju client2, latency maksimal 30 ms dan packet loss maksimal 0.5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 30,
+      "max_packet_loss_pct": 0.5
+    }
+  },
+  {
+    "instruction": "Dari client1 ke client2, lakukan ping dengan latency maksimal 40 ms dan packet loss maksimal 1.5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 40,
+      "max_packet_loss_pct": 1.5
+    }
+  },
+  {
+    "instruction": "Lakukan ping dari client2 menuju client1, latency tidak lebih dari 40 ms dan packet loss maksimal 1.5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 40,
+      "max_packet_loss_pct": 1.5
+    }
+  },
+  {
+    "instruction": "Pastikan client1 bisa ping client2 dengan latency maksimal 40 ms dan packet loss hingga 1.5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 40,
+      "max_packet_loss_pct": 1.5
+    }
+  },
+  {
+    "instruction": "Uji ping client2 ke client1 dengan latensi maksimal 40 ms dan packet loss maksimal 1.5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 40,
+      "max_packet_loss_pct": 1.5
+    }
+  },
+  {
+    "instruction": "Jaga koneksi ping dari client1 ke client2, latency maksimal 40 ms dan packet loss maksimal 1.5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 40,
+      "max_packet_loss_pct": 1.5
+    }
+  },
+  {
+    "instruction": "Periksa ping antara client2 dan client1, latency maksimal 40 ms dan packet loss maksimal 1.5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 40,
+      "max_packet_loss_pct": 1.5
+    }
+  },
+  {
+    "instruction": "Koneksi ping dari client1 ke client2 harus memiliki latency maksimal 40 ms dan packet loss maksimal 1.5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 40,
+      "max_packet_loss_pct": 1.5
+    }
+  },
+  {
+    "instruction": "Verifikasi ping client2 menuju client1 dengan latency maksimal 40 ms dan packet loss maksimal 1.5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 40,
+      "max_packet_loss_pct": 1.5
+    }
+  },
+  {
+    "instruction": "Pastikan ping dari client1 ke client2 memenuhi latensi maksimal 40 ms dan packet loss maksimal 1.5%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 40,
+      "max_packet_loss_pct": 1.5
+    }
+  },
+  {
+    "instruction": "Monitor ping dari client2 menuju client1, latency maksimal 40 ms dan packet loss maksimal 1.5%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 40,
+      "max_packet_loss_pct": 1.5
+    }
+  },
+  {
+    "instruction": "Dari client2 ke client1, lakukan ping dengan latency maksimal 50 ms dan packet loss maksimal 10%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 50,
+      "max_packet_loss_pct": 10
+    }
+  },
+  {
+    "instruction": "Lakukan ping dari client1 menuju client2, latency tidak lebih dari 50 ms dan packet loss maksimal 10%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 50,
+      "max_packet_loss_pct": 10
+    }
+  },
+  {
+    "instruction": "Pastikan client2 bisa ping client1 dengan latency maksimal 50 ms dan packet loss hingga 10%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 50,
+      "max_packet_loss_pct": 10
+    }
+  },
+  {
+    "instruction": "Uji ping client1 ke client2 dengan latensi maksimal 50 ms dan packet loss maksimal 10%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 50,
+      "max_packet_loss_pct": 10
+    }
+  },
+  {
+    "instruction": "Jaga koneksi ping dari client2 ke client1, latency maksimal 50 ms dan packet loss maksimal 10%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 50,
+      "max_packet_loss_pct": 10
+    }
+  },
+  {
+    "instruction": "Periksa ping antara client1 dan client2, latency maksimal 50 ms dan packet loss maksimal 10%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 50,
+      "max_packet_loss_pct": 10
+    }
+  },
+  {
+    "instruction": "Koneksi ping dari client2 ke client1 harus memiliki latency maksimal 50 ms dan packet loss maksimal 10%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 50,
+      "max_packet_loss_pct": 10
+    }
+  },
+  {
+    "instruction": "Verifikasi ping client1 menuju client2 dengan latency maksimal 50 ms dan packet loss maksimal 10%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 50,
+      "max_packet_loss_pct": 10
+    }
+  },
+  {
+    "instruction": "Pastikan ping dari client2 ke client1 memenuhi latensi maksimal 50 ms dan packet loss maksimal 10%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 50,
+      "max_packet_loss_pct": 10
+    }
+  },
+  {
+    "instruction": "Monitor ping dari client1 menuju client2, latency maksimal 50 ms dan packet loss maksimal 10%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 50,
+      "max_packet_loss_pct": 10
+    }
+  },
+  {
+    "instruction": "Dari client1 ke client2, lakukan ping dengan latency maksimal 75 ms dan packet loss maksimal 15%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 75,
+      "max_packet_loss_pct": 15
+    }
+  },
+  {
+    "instruction": "Lakukan ping dari client2 menuju client1, latency tidak lebih dari 75 ms dan packet loss maksimal 15%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 75,
+      "max_packet_loss_pct": 15
+    }
+  },
+  {
+    "instruction": "Pastikan client1 bisa ping client2 dengan latency maksimal 75 ms dan packet loss hingga 15%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 75,
+      "max_packet_loss_pct": 15
+    }
+  },
+  {
+    "instruction": "Uji ping client2 ke client1 dengan latensi maksimal 75 ms dan packet loss maksimal 15%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 75,
+      "max_packet_loss_pct": 15
+    }
+  },
+  {
+    "instruction": "Jaga koneksi ping dari client1 ke client2, latency maksimal 75 ms dan packet loss maksimal 15%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 75,
+      "max_packet_loss_pct": 15
+    }
+  },
+  {
+    "instruction": "Periksa ping antara client2 dan client1, latency maksimal 75 ms dan packet loss maksimal 15%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 75,
+      "max_packet_loss_pct": 15
+    }
+  },
+  {
+    "instruction": "Koneksi ping dari client1 ke client2 harus memiliki latency maksimal 75 ms dan packet loss maksimal 15%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 75,
+      "max_packet_loss_pct": 15
+    }
+  },
+  {
+    "instruction": "Verifikasi ping client2 menuju client1 dengan latency maksimal 75 ms dan packet loss maksimal 15%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 75,
+      "max_packet_loss_pct": 15
+    }
+  },
+  {
+    "instruction": "Pastikan ping dari client1 ke client2 memenuhi latensi maksimal 75 ms dan packet loss maksimal 15%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 75,
+      "max_packet_loss_pct": 15
+    }
+  },
+  {
+    "instruction": "Monitor ping dari client2 menuju client1, latency maksimal 75 ms dan packet loss maksimal 15%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 75,
+      "max_packet_loss_pct": 15
+    }
+  },
+  {
+    "instruction": "Dari client2 ke client1, lakukan ping dengan latency maksimal 100 ms dan packet loss maksimal 20%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 100,
+      "max_packet_loss_pct": 20
+    }
+  },
+  {
+    "instruction": "Lakukan ping dari client1 menuju client2, latency tidak lebih dari 100 ms dan packet loss maksimal 20%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 100,
+      "max_packet_loss_pct": 20
+    }
+  },
+  {
+    "instruction": "Pastikan client2 bisa ping client1 dengan latency maksimal 100 ms dan packet loss hingga 20%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 100,
+      "max_packet_loss_pct": 20
+    }
+  },
+  {
+    "instruction": "Uji ping client1 ke client2 dengan latensi maksimal 100 ms dan packet loss maksimal 20%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 100,
+      "max_packet_loss_pct": 20
+    }
+  },
+  {
+    "instruction": "Jaga koneksi ping dari client2 ke client1, latency maksimal 100 ms dan packet loss maksimal 20%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 100,
+      "max_packet_loss_pct": 20
+    }
+  },
+  {
+    "instruction": "Periksa ping antara client1 dan client2, latency maksimal 100 ms dan packet loss maksimal 20%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 100,
+      "max_packet_loss_pct": 20
+    }
+  },
+  {
+    "instruction": "Koneksi ping dari client2 ke client1 harus memiliki latency maksimal 100 ms dan packet loss maksimal 20%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 100,
+      "max_packet_loss_pct": 20
+    }
+  },
+  {
+    "instruction": "Verifikasi ping client1 menuju client2 dengan latency maksimal 100 ms dan packet loss maksimal 20%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 100,
+      "max_packet_loss_pct": 20
+    }
+  },
+  {
+    "instruction": "Pastikan ping dari client2 ke client1 memenuhi latensi maksimal 100 ms dan packet loss maksimal 20%.",
+    "expected": {
+      "source": "client2",
+      "destination": "client1",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 100,
+      "max_packet_loss_pct": 20
+    }
+  },
+  {
+    "instruction": "Monitor ping dari client1 menuju client2, latency maksimal 100 ms dan packet loss maksimal 20%.",
+    "expected": {
+      "source": "client1",
+      "destination": "client2",
+      "protocol": "ICMP",
+      "required_reachability": true,
+      "max_avg_rtt_ms": 100,
+      "max_packet_loss_pct": 20
+    }
+  }
+]

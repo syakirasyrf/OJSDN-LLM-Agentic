@@ -1,0 +1,58 @@
+=== OJAN NETWORKX VERIFIER ===
+LINK leaf1 <-> spine1: UP
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: PASS
+Reachability: PASS
+STATE: HEALTHY
+REKOMENDASI: Tidak perlu perubahan konfigurasi
+Data tersimpan: hasil_agent_networkx.csv
+
+FAULT INJECTION: prefix
+=== OJAN NETWORKX VERIFIER ===
+LINK leaf1 <-> spine1: UP
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: FAIL
+Reachability: FAIL
+STATE: VIOLATION
+REKOMENDASI: Investigasi penyebab sebelum rollback
+Data tersimpan: hasil_agent_networkx.csv
+
+ROOT CAUSE: prefix
+AUTOMATIC RECOVERY: prefix
+=== OJAN NETWORKX VERIFIER ===
+LINK leaf1 <-> spine1: UP
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: PASS
+Reachability: PASS
+STATE: HEALTHY
+REKOMENDASI: Tidak perlu perubahan konfigurasi
+Data tersimpan: hasil_agent_networkx.csv
+
+Detection time: 3.928 s
+Rollback time: 0.061 s
+Verification time: 3.987 s
+Total recovery time: 7.976 s
+Automatic rollback: True
+Recovery: True
+DYNAMIC ROLLBACK: PASS

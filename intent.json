@@ -1,0 +1,10 @@
+{
+  "source_router": "leaf1",
+  "expected_prefix": "192.168.20.0/24",
+  "expected_neighbors": {
+    "10.0.11.2": 65001,
+    "10.0.12.2": 65002
+  },
+  "source_client": "client1",
+  "destination_client_ip": "192.168.20.10"
+}

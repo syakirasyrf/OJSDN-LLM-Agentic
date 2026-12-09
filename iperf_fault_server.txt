@@ -1,0 +1,20 @@
+-----------------------------------------------------------
+Server listening on 5201 (test #1)
+-----------------------------------------------------------
+Accepted connection from 192.168.10.10, port 32866
+[  5] local 192.168.20.10 port 5201 connected to 192.168.10.10 port 58650
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-1.00   sec  10.2 MBytes  85.1 Mbits/sec  0.171 ms  131/1258 (10%)  
+[  5]   1.00-2.00   sec  10.8 MBytes  90.7 Mbits/sec  0.239 ms  123/1323 (9.3%)  
+[  5]   2.00-3.00   sec  10.7 MBytes  89.9 Mbits/sec  0.142 ms  133/1323 (10%)  
+[  5]   3.00-4.00   sec  10.7 MBytes  89.7 Mbits/sec  0.245 ms  136/1323 (10%)  
+[  5]   4.00-5.00   sec  10.9 MBytes  91.5 Mbits/sec  0.215 ms  113/1323 (8.5%)  
+[  5]   5.00-6.00   sec  10.7 MBytes  89.9 Mbits/sec  0.205 ms  133/1323 (10%)  
+[  5]   6.00-7.00   sec  10.6 MBytes  89.2 Mbits/sec  0.195 ms  144/1324 (11%)  
+[  5]   7.00-8.00   sec  10.7 MBytes  90.1 Mbits/sec  0.207 ms  130/1322 (9.8%)  
+[  5]   8.00-9.00   sec  10.6 MBytes  88.9 Mbits/sec  0.190 ms  146/1323 (11%)  
+[  5]   9.00-10.00  sec  10.6 MBytes  89.2 Mbits/sec  0.235 ms  142/1322 (11%)  
+[  5]  10.00-10.05  sec   507 KBytes  81.9 Mbits/sec  0.214 ms  12/67 (18%)  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-10.05  sec   107 MBytes  89.4 Mbits/sec  0.214 ms  1343/13231 (10%)  receiver

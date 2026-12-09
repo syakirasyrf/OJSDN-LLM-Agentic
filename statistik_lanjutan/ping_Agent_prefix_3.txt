@@ -1,0 +1,59 @@
+PING 192.168.20.10 (192.168.20.10) 56(84) bytes of data.
+[1796639868.755629] 64 bytes from 192.168.20.10: icmp_seq=1 ttl=61 time=0.125 ms
+[1796639868.957121] 64 bytes from 192.168.20.10: icmp_seq=2 ttl=61 time=0.153 ms
+[1796639869.161589] 64 bytes from 192.168.20.10: icmp_seq=3 ttl=61 time=0.226 ms
+[1796639869.369643] 64 bytes from 192.168.20.10: icmp_seq=4 ttl=61 time=0.306 ms
+[1796639869.573156] 64 bytes from 192.168.20.10: icmp_seq=5 ttl=61 time=0.183 ms
+[1796639869.777486] 64 bytes from 192.168.20.10: icmp_seq=6 ttl=61 time=0.173 ms
+[1796639869.985251] 64 bytes from 192.168.20.10: icmp_seq=7 ttl=61 time=0.234 ms
+[1796639870.189510] 64 bytes from 192.168.20.10: icmp_seq=8 ttl=61 time=0.190 ms
+[1796639870.393309] 64 bytes from 192.168.20.10: icmp_seq=9 ttl=61 time=0.172 ms
+[1796639870.597553] 64 bytes from 192.168.20.10: icmp_seq=10 ttl=61 time=0.329 ms
+[1796639870.801192] 64 bytes from 192.168.20.10: icmp_seq=11 ttl=61 time=0.163 ms
+[1796639871.004860] 64 bytes from 192.168.20.10: icmp_seq=12 ttl=61 time=0.065 ms
+[1796639871.208891] 64 bytes from 192.168.20.10: icmp_seq=13 ttl=61 time=0.085 ms
+[1796639871.417577] 64 bytes from 192.168.20.10: icmp_seq=14 ttl=61 time=0.090 ms
+[1796639871.620889] 64 bytes from 192.168.20.10: icmp_seq=15 ttl=61 time=0.087 ms
+[1796639871.824980] 64 bytes from 192.168.20.10: icmp_seq=16 ttl=61 time=0.065 ms
+[1796639872.028955] 64 bytes from 192.168.20.10: icmp_seq=17 ttl=61 time=0.070 ms
+[1796639872.233659] 64 bytes from 192.168.20.10: icmp_seq=18 ttl=61 time=0.227 ms
+[1796639872.437509] 64 bytes from 192.168.20.10: icmp_seq=19 ttl=61 time=0.184 ms
+[1796639872.645685] 64 bytes from 192.168.20.10: icmp_seq=20 ttl=61 time=0.455 ms
+[1796639872.849512] 64 bytes from 192.168.20.10: icmp_seq=21 ttl=61 time=0.246 ms
+[1796639873.057290] 64 bytes from 192.168.20.10: icmp_seq=22 ttl=61 time=0.228 ms
+[1796639873.264971] 64 bytes from 192.168.20.10: icmp_seq=23 ttl=61 time=0.067 ms
+[1796639873.468938] From 192.168.10.1 icmp_seq=24 Destination Net Unreachable
+[1796639873.672877] From 192.168.10.1 icmp_seq=25 Destination Net Unreachable
+[1796639877.981497] 64 bytes from 192.168.20.10: icmp_seq=46 ttl=61 time=0.188 ms
+[1796639878.185442] 64 bytes from 192.168.20.10: icmp_seq=47 ttl=61 time=0.208 ms
+[1796639878.389480] 64 bytes from 192.168.20.10: icmp_seq=48 ttl=61 time=0.240 ms
+[1796639878.593136] 64 bytes from 192.168.20.10: icmp_seq=49 ttl=61 time=0.181 ms
+[1796639878.797417] 64 bytes from 192.168.20.10: icmp_seq=50 ttl=61 time=0.154 ms
+[1796639879.005172] 64 bytes from 192.168.20.10: icmp_seq=51 ttl=61 time=0.149 ms
+[1796639879.209077] 64 bytes from 192.168.20.10: icmp_seq=52 ttl=61 time=0.160 ms
+[1796639879.413051] 64 bytes from 192.168.20.10: icmp_seq=53 ttl=61 time=0.123 ms
+[1796639879.621088] 64 bytes from 192.168.20.10: icmp_seq=54 ttl=61 time=0.124 ms
+[1796639879.824880] 64 bytes from 192.168.20.10: icmp_seq=55 ttl=61 time=0.081 ms
+[1796639880.032875] 64 bytes from 192.168.20.10: icmp_seq=56 ttl=61 time=0.063 ms
+[1796639880.236881] 64 bytes from 192.168.20.10: icmp_seq=57 ttl=61 time=0.083 ms
+[1796639880.444931] 64 bytes from 192.168.20.10: icmp_seq=58 ttl=61 time=0.074 ms
+[1796639880.648903] 64 bytes from 192.168.20.10: icmp_seq=59 ttl=61 time=0.074 ms
+[1796639880.857218] 64 bytes from 192.168.20.10: icmp_seq=60 ttl=61 time=0.171 ms
+[1796639881.061216] 64 bytes from 192.168.20.10: icmp_seq=61 ttl=61 time=0.158 ms
+[1796639881.269231] 64 bytes from 192.168.20.10: icmp_seq=62 ttl=61 time=0.146 ms
+[1796639881.472920] 64 bytes from 192.168.20.10: icmp_seq=63 ttl=61 time=0.083 ms
+[1796639881.676994] 64 bytes from 192.168.20.10: icmp_seq=64 ttl=61 time=0.098 ms
+[1796639881.884901] 64 bytes from 192.168.20.10: icmp_seq=65 ttl=61 time=0.089 ms
+[1796639882.088895] 64 bytes from 192.168.20.10: icmp_seq=66 ttl=61 time=0.083 ms
+[1796639882.292995] 64 bytes from 192.168.20.10: icmp_seq=67 ttl=61 time=0.072 ms
+[1796639882.497508] 64 bytes from 192.168.20.10: icmp_seq=68 ttl=61 time=0.136 ms
+[1796639882.701260] 64 bytes from 192.168.20.10: icmp_seq=69 ttl=61 time=0.200 ms
+[1796639882.905293] 64 bytes from 192.168.20.10: icmp_seq=70 ttl=61 time=0.166 ms
+[1796639883.109292] 64 bytes from 192.168.20.10: icmp_seq=71 ttl=61 time=0.168 ms
+[1796639883.313219] 64 bytes from 192.168.20.10: icmp_seq=72 ttl=61 time=0.187 ms
+[1796639883.521141] 64 bytes from 192.168.20.10: icmp_seq=73 ttl=61 time=0.164 ms
+[1796639883.729094] 64 bytes from 192.168.20.10: icmp_seq=74 ttl=61 time=0.184 ms
+
+--- 192.168.20.10 ping statistics ---
+74 packets transmitted, 52 received, +2 errors, 29.7297% packet loss, time 14973ms
+rtt min/avg/max/mdev = 0.063/0.156/0.455/0.075 ms

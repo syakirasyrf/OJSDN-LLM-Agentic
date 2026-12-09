@@ -1,0 +1,8 @@
+{
+  "source": "client1",
+  "destination": "client2",
+  "protocol": "ICMP",
+  "required_reachability": true,
+  "max_avg_rtt_ms": 20,
+  "max_packet_loss_pct": 1
+}

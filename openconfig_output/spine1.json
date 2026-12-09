@@ -1,0 +1,61 @@
+{
+  "openconfig-bgp:bgp": {
+    "global": {
+      "config": {
+        "as": 65001,
+        "router-id": "1.1.1.1"
+      },
+      "afi-safis": {
+        "afi-safi": [
+          {
+            "afi-safi-name": "openconfig-bgp-types:IPV4_UNICAST",
+            "config": {
+              "afi-safi-name": "openconfig-bgp-types:IPV4_UNICAST",
+              "enabled": true
+            }
+          }
+        ]
+      }
+    },
+    "neighbors": {
+      "neighbor": [
+        {
+          "neighbor-address": "10.0.11.1",
+          "config": {
+            "neighbor-address": "10.0.11.1",
+            "peer-as": 65101
+          },
+          "afi-safis": {
+            "afi-safi": [
+              {
+                "afi-safi-name": "openconfig-bgp-types:IPV4_UNICAST",
+                "config": {
+                  "afi-safi-name": "openconfig-bgp-types:IPV4_UNICAST",
+                  "enabled": true
+                }
+              }
+            ]
+          }
+        },
+        {
+          "neighbor-address": "10.0.21.1",
+          "config": {
+            "neighbor-address": "10.0.21.1",
+            "peer-as": 65102
+          },
+          "afi-safis": {
+            "afi-safi": [
+              {
+                "afi-safi-name": "openconfig-bgp-types:IPV4_UNICAST",
+                "config": {
+                  "afi-safi-name": "openconfig-bgp-types:IPV4_UNICAST",
+                  "enabled": true
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "source": "client1",
+  "destination": "client2",
+  "protocol": "ICMP",
+  "required_reachability": true
+}

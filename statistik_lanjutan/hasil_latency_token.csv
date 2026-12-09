@@ -1,0 +1,10 @@
+instruction,model,translation_s,intent_to_execution_s,intent_to_result_s,input_tokens,output_tokens,ping_status,ping_output
+"Dari client1 ke client2, lakukan ping dengan latency maksimal 20 ms dan packet loss maksimal 1%.",llama3:8b-instruct-q4_0,128.271,128.271,130.346,441,49,PASS,"PING 192.168.20.10 (192.168.20.10): 56 data bytes
+64 bytes from 192.168.20.10: seq=0 ttl=61 time=0.697 ms
+64 bytes from 192.168.20.10: seq=1 ttl=61 time=0.123 ms
+64 bytes from 192.168.20.10: seq=2 ttl=61 time=0.216 ms
+
+--- 192.168.20.10 ping statistics ---
+3 packets transmitted, 3 packets received, 0% packet loss
+round-trip min/avg/max = 0.123/0.345/0.697 ms
+"

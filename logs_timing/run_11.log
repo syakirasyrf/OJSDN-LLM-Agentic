@@ -1,0 +1,10 @@
+=== EKSPERIMEN WAKTU DETEKSI & ROLLBACK ===
+Kondisi awal: PASS
+Membuat gangguan BGP...
+Menjalankan rollback...
+
+=== HASIL PENGUKURAN ===
+Detection Time: 3.2626500050000686 detik
+Recovery Time: 3.123409210999853 detik
+STATUS: PASS
+Data tersimpan di hasil_timing.csv

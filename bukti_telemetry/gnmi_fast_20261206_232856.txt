@@ -1,0 +1,11 @@
+gNMI ON_CHANGE: READY
+Trial 1: 17.851 ms | PASS
+Trial 2: 19.763 ms | PASS
+Trial 3: 36.045 ms | PASS
+Trial 4: 19.507 ms | PASS
+Trial 5: 36.685 ms | PASS
+Mean: 25.970 ms
+Median: 19.763 ms
+Max: 36.685 ms
+PASS: 5/5
+LINK RESTORED: UP

@@ -1,0 +1,28 @@
+{
+  "notification": [
+    {
+      "timestamp": 1796642968674655968,
+      "prefix": null,
+      "alias": null,
+      "atomic": false,
+      "update": [
+        {
+          "path": "srl_nokia-interfaces:interface[name=ethernet-1/1]/oper-state",
+          "val": "up"
+        }
+      ]
+    },
+    {
+      "timestamp": 1796642968675886468,
+      "prefix": null,
+      "alias": null,
+      "atomic": false,
+      "update": [
+        {
+          "path": "srl_nokia-interfaces:interface[name=ethernet-1/2]/oper-state",
+          "val": "up"
+        }
+      ]
+    }
+  ]
+}

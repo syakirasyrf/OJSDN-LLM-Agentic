@@ -1,0 +1,26 @@
+{
+  "spine1": {
+    "total_peers": 2,
+    "established_peers": 2,
+    "eth1": "up",
+    "eth2": "up"
+  },
+  "spine2": {
+    "total_peers": 2,
+    "established_peers": 2,
+    "eth1": "up",
+    "eth2": "up"
+  },
+  "leaf1": {
+    "total_peers": 2,
+    "established_peers": 2,
+    "eth1": "up",
+    "eth2": "up"
+  },
+  "leaf2": {
+    "total_peers": 2,
+    "established_peers": 2,
+    "eth1": "up",
+    "eth2": "up"
+  }
+}

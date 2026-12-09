@@ -1,0 +1,24 @@
+=== MULTI-VENDOR DYNAMIC ROLLBACK AGENT ===
+=== OJAN MULTI-VENDOR NETWORKX VERIFIER ===
+TELEMETRY leaf1 (FRRouting): OK
+TELEMETRY leaf2 (FRRouting): OK
+TELEMETRY spine1 (FRRouting): OK
+TELEMETRY spine2 (Nokia SR Linux): OK
+LINK leaf1 <-> spine1: UP
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: PASS
+Reachability: PASS
+STATE: HEALTHY
+REKOMENDASI: Tidak perlu perubahan konfigurasi
+Data tersimpan: hasil_agent_networkx_multi.csv
+
+Prefix OK: True
+Disabled interfaces: []
+STATE: HEALTHY

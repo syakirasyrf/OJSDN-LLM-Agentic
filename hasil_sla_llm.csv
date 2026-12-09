@@ -1,0 +1,7 @@
+timestamp,source,destination,max_rtt_ms,max_loss_pct,actual_rtt_ms,actual_loss_pct,status
+2026-11-11T15:34:04,client1,client2,20.0,1.0,0.267,0.0,PASS
+2026-11-11T16:21:50,client1,client2,20.0,1.0,0.224,0.0,PASS
+2026-11-11T16:22:08,client1,client2,20.0,1.0,0.273,0.0,PASS
+2026-11-11T16:22:13,client1,client2,20.0,1.0,50.616,20.0,VIOLATION
+2026-11-11T16:22:17,client1,client2,20.0,1.0,0.262,0.0,PASS
+2026-11-11T16:25:55,client1,client2,15,2,0.307,0.0,PASS

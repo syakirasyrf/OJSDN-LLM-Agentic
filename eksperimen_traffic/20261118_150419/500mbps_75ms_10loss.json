@@ -1,0 +1,26 @@
+{
+	"start":	{
+		"connected":	[],
+		"version":	"iperf 3.20",
+		"system_info":	"Linux DESKTOP-II7STFO 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64",
+		"timestamp":	{
+			"time":	"Wed, 18 Nov 2026 08:05:21 GMT",
+			"timesecs":	1794989121,
+			"timemillisecs":	1794989121237
+		},
+		"connecting_to":	{
+			"host":	"192.168.20.10",
+			"port":	5201
+		},
+		"cookie":	"vhnjhp6ilet4dlgudkzdjew35cx7vle6zcyf",
+		"target_bitrate":	500000000,
+		"fq_rate":	0,
+		"sock_bufsize":	0,
+		"sndbuf_actual":	212992,
+		"rcvbuf_actual":	212992
+	},
+	"intervals":	[],
+	"end":	{
+	},
+	"error":	"unable to read from stream socket: Resource temporarily unavailable"
+}

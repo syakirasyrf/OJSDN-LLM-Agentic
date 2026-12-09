@@ -1,0 +1,171 @@
+id,instruction,expected,actual,status,duration_s,log
+1,"Dari client1 ke client2, lakukan ping dengan latency maksimal 5 ms dan packet loss maksimal 0%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}",PASS,15.78,"=== OPTIMIZED DYNAMIC INTENT ===
+Masukkan instruksi jaringan:
+> 
+Mengirim instruksi ke Llama 3.2...
+
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5,
+  ""max_packet_loss_pct"": 0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+2,"Lakukan ping dari client2 menuju client1, latency tidak lebih dari 5 ms dan packet loss maksimal 0%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}",PASS,25.049,"=== OPTIMIZED DYNAMIC INTENT ===
+Masukkan instruksi jaringan:
+> 
+Mengirim instruksi ke Llama 3.2...
+
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5,
+  ""max_packet_loss_pct"": 0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+3,Pastikan client1 bisa ping client2 dengan latency maksimal 5 ms dan packet loss hingga 0%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}",PASS,24.11,"=== OPTIMIZED DYNAMIC INTENT ===
+Masukkan instruksi jaringan:
+> 
+Mengirim instruksi ke Llama 3.2...
+
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5,
+  ""max_packet_loss_pct"": 0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+4,Uji ping client2 ke client1 dengan latensi maksimal 5 ms dan packet loss maksimal 0%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}",PASS,18.707,"=== OPTIMIZED DYNAMIC INTENT ===
+Masukkan instruksi jaringan:
+> 
+Mengirim instruksi ke Llama 3.2...
+
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5,
+  ""max_packet_loss_pct"": 0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+5,"Jaga koneksi ping dari client1 ke client2, latency maksimal 5 ms dan packet loss maksimal 0%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}",PASS,20.992,"=== OPTIMIZED DYNAMIC INTENT ===
+Masukkan instruksi jaringan:
+> 
+Mengirim instruksi ke Llama 3.2...
+
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5,
+  ""max_packet_loss_pct"": 0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+6,"Periksa ping antara client2 dan client1, latency maksimal 5 ms dan packet loss maksimal 0%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}",PASS,21.221,"=== OPTIMIZED DYNAMIC INTENT ===
+Masukkan instruksi jaringan:
+> 
+Mengirim instruksi ke Llama 3.2...
+
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5,
+  ""max_packet_loss_pct"": 0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+7,Koneksi ping dari client1 ke client2 harus memiliki latency maksimal 5 ms dan packet loss maksimal 0%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}",PASS,22.486,"=== OPTIMIZED DYNAMIC INTENT ===
+Masukkan instruksi jaringan:
+> 
+Mengirim instruksi ke Llama 3.2...
+
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5,
+  ""max_packet_loss_pct"": 0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+8,Verifikasi ping client2 menuju client1 dengan latency maksimal 5 ms dan packet loss maksimal 0%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}",PASS,19.655,"=== OPTIMIZED DYNAMIC INTENT ===
+Masukkan instruksi jaringan:
+> 
+Mengirim instruksi ke Llama 3.2...
+
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5,
+  ""max_packet_loss_pct"": 0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+9,Pastikan ping dari client1 ke client2 memenuhi latensi maksimal 5 ms dan packet loss maksimal 0%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}",PASS,20.007,"=== OPTIMIZED DYNAMIC INTENT ===
+Masukkan instruksi jaringan:
+> 
+Mengirim instruksi ke Llama 3.2...
+
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5,
+  ""max_packet_loss_pct"": 0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+10,"Monitor ping dari client2 menuju client1, latency maksimal 5 ms dan packet loss maksimal 0%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}",PASS,21.948,"=== OPTIMIZED DYNAMIC INTENT ===
+Masukkan instruksi jaringan:
+> 
+Mengirim instruksi ke Llama 3.2...
+
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5,
+  ""max_packet_loss_pct"": 0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"

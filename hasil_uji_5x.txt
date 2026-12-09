@@ -1,0 +1,45 @@
+===== PERCOBAAN 1 =====
+Kondisi awal: PASS
+Simulasi: hentikan iklan rute client2 di leaf2
+FAIL terdeteksi: True
+Rollback: kembalikan iklan rute client2 di leaf2
+PASS setelah rollback: True
+HASIL: BERHASIL
+Waktu total: 8697385.670 detik
+
+===== PERCOBAAN 2 =====
+Kondisi awal: PASS
+Simulasi: hentikan iklan rute client2 di leaf2
+FAIL terdeteksi: True
+Rollback: kembalikan iklan rute client2 di leaf2
+PASS setelah rollback: True
+HASIL: BERHASIL
+Waktu total: 6774669.093 detik
+
+===== PERCOBAAN 3 =====
+Kondisi awal: PASS
+Simulasi: hentikan iklan rute client2 di leaf2
+FAIL terdeteksi: True
+Rollback: kembalikan iklan rute client2 di leaf2
+PASS setelah rollback: True
+HASIL: BERHASIL
+Waktu total: 7923360.136 detik
+
+===== PERCOBAAN 4 =====
+Kondisi awal: PASS
+Simulasi: hentikan iklan rute client2 di leaf2
+FAIL terdeteksi: True
+Rollback: kembalikan iklan rute client2 di leaf2
+PASS setelah rollback: True
+HASIL: BERHASIL
+Waktu total: 6670661.647 detik
+
+===== PERCOBAAN 5 =====
+Kondisi awal: PASS
+Simulasi: hentikan iklan rute client2 di leaf2
+FAIL terdeteksi: True
+Rollback: kembalikan iklan rute client2 di leaf2
+PASS setelah rollback: True
+HASIL: BERHASIL
+Waktu total: 6249570.925 detik
+

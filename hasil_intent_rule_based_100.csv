@@ -1,0 +1,1501 @@
+id,instruction,expected,actual,status,duration_s,log
+1,"Dari client1 ke client2, lakukan ping dengan latency maksimal 5 ms dan packet loss maksimal 0%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5.0, ""max_packet_loss_pct"": 0.0}",PASS,0.121,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5.0,
+  ""max_packet_loss_pct"": 0.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+2,"Lakukan ping dari client2 menuju client1, latency tidak lebih dari 5 ms dan packet loss maksimal 0%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5.0, ""max_packet_loss_pct"": 0.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5.0,
+  ""max_packet_loss_pct"": 0.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+3,Pastikan client1 bisa ping client2 dengan latency maksimal 5 ms dan packet loss hingga 0%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5.0, ""max_packet_loss_pct"": 0.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5.0,
+  ""max_packet_loss_pct"": 0.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+4,Uji ping client2 ke client1 dengan latensi maksimal 5 ms dan packet loss maksimal 0%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5.0, ""max_packet_loss_pct"": 0.0}",PASS,0.057,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5.0,
+  ""max_packet_loss_pct"": 0.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+5,"Jaga koneksi ping dari client1 ke client2, latency maksimal 5 ms dan packet loss maksimal 0%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5.0, ""max_packet_loss_pct"": 0.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5.0,
+  ""max_packet_loss_pct"": 0.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+6,"Periksa ping antara client2 dan client1, latency maksimal 5 ms dan packet loss maksimal 0%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5.0, ""max_packet_loss_pct"": 0.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5.0,
+  ""max_packet_loss_pct"": 0.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+7,Koneksi ping dari client1 ke client2 harus memiliki latency maksimal 5 ms dan packet loss maksimal 0%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5.0, ""max_packet_loss_pct"": 0.0}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5.0,
+  ""max_packet_loss_pct"": 0.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+8,Verifikasi ping client2 menuju client1 dengan latency maksimal 5 ms dan packet loss maksimal 0%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5.0, ""max_packet_loss_pct"": 0.0}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5.0,
+  ""max_packet_loss_pct"": 0.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+9,Pastikan ping dari client1 ke client2 memenuhi latensi maksimal 5 ms dan packet loss maksimal 0%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5.0, ""max_packet_loss_pct"": 0.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5.0,
+  ""max_packet_loss_pct"": 0.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+10,"Monitor ping dari client2 menuju client1, latency maksimal 5 ms dan packet loss maksimal 0%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5, ""max_packet_loss_pct"": 0}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 5.0, ""max_packet_loss_pct"": 0.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 5.0,
+  ""max_packet_loss_pct"": 0.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+11,"Dari client2 ke client1, lakukan ping dengan latency maksimal 10 ms dan packet loss maksimal 1%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10, ""max_packet_loss_pct"": 1}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10.0, ""max_packet_loss_pct"": 1.0}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 10.0,
+  ""max_packet_loss_pct"": 1.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+12,"Lakukan ping dari client1 menuju client2, latency tidak lebih dari 10 ms dan packet loss maksimal 1%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10, ""max_packet_loss_pct"": 1}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10.0, ""max_packet_loss_pct"": 1.0}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 10.0,
+  ""max_packet_loss_pct"": 1.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+13,Pastikan client2 bisa ping client1 dengan latency maksimal 10 ms dan packet loss hingga 1%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10, ""max_packet_loss_pct"": 1}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10.0, ""max_packet_loss_pct"": 1.0}",PASS,0.063,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 10.0,
+  ""max_packet_loss_pct"": 1.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+14,Uji ping client1 ke client2 dengan latensi maksimal 10 ms dan packet loss maksimal 1%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10, ""max_packet_loss_pct"": 1}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10.0, ""max_packet_loss_pct"": 1.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 10.0,
+  ""max_packet_loss_pct"": 1.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+15,"Jaga koneksi ping dari client2 ke client1, latency maksimal 10 ms dan packet loss maksimal 1%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10, ""max_packet_loss_pct"": 1}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10.0, ""max_packet_loss_pct"": 1.0}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 10.0,
+  ""max_packet_loss_pct"": 1.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+16,"Periksa ping antara client1 dan client2, latency maksimal 10 ms dan packet loss maksimal 1%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10, ""max_packet_loss_pct"": 1}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10.0, ""max_packet_loss_pct"": 1.0}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 10.0,
+  ""max_packet_loss_pct"": 1.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+17,Koneksi ping dari client2 ke client1 harus memiliki latency maksimal 10 ms dan packet loss maksimal 1%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10, ""max_packet_loss_pct"": 1}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10.0, ""max_packet_loss_pct"": 1.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 10.0,
+  ""max_packet_loss_pct"": 1.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+18,Verifikasi ping client1 menuju client2 dengan latency maksimal 10 ms dan packet loss maksimal 1%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10, ""max_packet_loss_pct"": 1}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10.0, ""max_packet_loss_pct"": 1.0}",PASS,0.057,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 10.0,
+  ""max_packet_loss_pct"": 1.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+19,Pastikan ping dari client2 ke client1 memenuhi latensi maksimal 10 ms dan packet loss maksimal 1%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10, ""max_packet_loss_pct"": 1}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10.0, ""max_packet_loss_pct"": 1.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 10.0,
+  ""max_packet_loss_pct"": 1.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+20,"Monitor ping dari client1 menuju client2, latency maksimal 10 ms dan packet loss maksimal 1%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10, ""max_packet_loss_pct"": 1}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 10.0, ""max_packet_loss_pct"": 1.0}",PASS,0.058,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 10.0,
+  ""max_packet_loss_pct"": 1.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+21,"Dari client1 ke client2, lakukan ping dengan latency maksimal 15 ms dan packet loss maksimal 2%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15, ""max_packet_loss_pct"": 2}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15.0, ""max_packet_loss_pct"": 2.0}",PASS,0.064,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 15.0,
+  ""max_packet_loss_pct"": 2.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+22,"Lakukan ping dari client2 menuju client1, latency tidak lebih dari 15 ms dan packet loss maksimal 2%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15, ""max_packet_loss_pct"": 2}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15.0, ""max_packet_loss_pct"": 2.0}",PASS,0.058,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 15.0,
+  ""max_packet_loss_pct"": 2.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+23,Pastikan client1 bisa ping client2 dengan latency maksimal 15 ms dan packet loss hingga 2%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15, ""max_packet_loss_pct"": 2}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15.0, ""max_packet_loss_pct"": 2.0}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 15.0,
+  ""max_packet_loss_pct"": 2.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+24,Uji ping client2 ke client1 dengan latensi maksimal 15 ms dan packet loss maksimal 2%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15, ""max_packet_loss_pct"": 2}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15.0, ""max_packet_loss_pct"": 2.0}",PASS,0.058,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 15.0,
+  ""max_packet_loss_pct"": 2.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+25,"Jaga koneksi ping dari client1 ke client2, latency maksimal 15 ms dan packet loss maksimal 2%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15, ""max_packet_loss_pct"": 2}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15.0, ""max_packet_loss_pct"": 2.0}",PASS,0.058,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 15.0,
+  ""max_packet_loss_pct"": 2.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+26,"Periksa ping antara client2 dan client1, latency maksimal 15 ms dan packet loss maksimal 2%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15, ""max_packet_loss_pct"": 2}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15.0, ""max_packet_loss_pct"": 2.0}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 15.0,
+  ""max_packet_loss_pct"": 2.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+27,Koneksi ping dari client1 ke client2 harus memiliki latency maksimal 15 ms dan packet loss maksimal 2%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15, ""max_packet_loss_pct"": 2}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15.0, ""max_packet_loss_pct"": 2.0}",PASS,0.059,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 15.0,
+  ""max_packet_loss_pct"": 2.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+28,Verifikasi ping client2 menuju client1 dengan latency maksimal 15 ms dan packet loss maksimal 2%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15, ""max_packet_loss_pct"": 2}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15.0, ""max_packet_loss_pct"": 2.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 15.0,
+  ""max_packet_loss_pct"": 2.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+29,Pastikan ping dari client1 ke client2 memenuhi latensi maksimal 15 ms dan packet loss maksimal 2%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15, ""max_packet_loss_pct"": 2}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15.0, ""max_packet_loss_pct"": 2.0}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 15.0,
+  ""max_packet_loss_pct"": 2.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+30,"Monitor ping dari client2 menuju client1, latency maksimal 15 ms dan packet loss maksimal 2%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15, ""max_packet_loss_pct"": 2}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 15.0, ""max_packet_loss_pct"": 2.0}",PASS,0.058,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 15.0,
+  ""max_packet_loss_pct"": 2.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+31,"Dari client2 ke client1, lakukan ping dengan latency maksimal 20 ms dan packet loss maksimal 3%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20, ""max_packet_loss_pct"": 3}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20.0, ""max_packet_loss_pct"": 3.0}",PASS,0.058,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 20.0,
+  ""max_packet_loss_pct"": 3.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+32,"Lakukan ping dari client1 menuju client2, latency tidak lebih dari 20 ms dan packet loss maksimal 3%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20, ""max_packet_loss_pct"": 3}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20.0, ""max_packet_loss_pct"": 3.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 20.0,
+  ""max_packet_loss_pct"": 3.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+33,Pastikan client2 bisa ping client1 dengan latency maksimal 20 ms dan packet loss hingga 3%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20, ""max_packet_loss_pct"": 3}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20.0, ""max_packet_loss_pct"": 3.0}",PASS,0.053,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 20.0,
+  ""max_packet_loss_pct"": 3.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+34,Uji ping client1 ke client2 dengan latensi maksimal 20 ms dan packet loss maksimal 3%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20, ""max_packet_loss_pct"": 3}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20.0, ""max_packet_loss_pct"": 3.0}",PASS,0.053,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 20.0,
+  ""max_packet_loss_pct"": 3.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+35,"Jaga koneksi ping dari client2 ke client1, latency maksimal 20 ms dan packet loss maksimal 3%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20, ""max_packet_loss_pct"": 3}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20.0, ""max_packet_loss_pct"": 3.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 20.0,
+  ""max_packet_loss_pct"": 3.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+36,"Periksa ping antara client1 dan client2, latency maksimal 20 ms dan packet loss maksimal 3%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20, ""max_packet_loss_pct"": 3}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20.0, ""max_packet_loss_pct"": 3.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 20.0,
+  ""max_packet_loss_pct"": 3.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+37,Koneksi ping dari client2 ke client1 harus memiliki latency maksimal 20 ms dan packet loss maksimal 3%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20, ""max_packet_loss_pct"": 3}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20.0, ""max_packet_loss_pct"": 3.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 20.0,
+  ""max_packet_loss_pct"": 3.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+38,Verifikasi ping client1 menuju client2 dengan latency maksimal 20 ms dan packet loss maksimal 3%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20, ""max_packet_loss_pct"": 3}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20.0, ""max_packet_loss_pct"": 3.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 20.0,
+  ""max_packet_loss_pct"": 3.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+39,Pastikan ping dari client2 ke client1 memenuhi latensi maksimal 20 ms dan packet loss maksimal 3%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20, ""max_packet_loss_pct"": 3}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20.0, ""max_packet_loss_pct"": 3.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 20.0,
+  ""max_packet_loss_pct"": 3.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+40,"Monitor ping dari client1 menuju client2, latency maksimal 20 ms dan packet loss maksimal 3%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20, ""max_packet_loss_pct"": 3}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 20.0, ""max_packet_loss_pct"": 3.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 20.0,
+  ""max_packet_loss_pct"": 3.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+41,"Dari client1 ke client2, lakukan ping dengan latency maksimal 25 ms dan packet loss maksimal 5%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25, ""max_packet_loss_pct"": 5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25.0, ""max_packet_loss_pct"": 5.0}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 25.0,
+  ""max_packet_loss_pct"": 5.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+42,"Lakukan ping dari client2 menuju client1, latency tidak lebih dari 25 ms dan packet loss maksimal 5%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25, ""max_packet_loss_pct"": 5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25.0, ""max_packet_loss_pct"": 5.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 25.0,
+  ""max_packet_loss_pct"": 5.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+43,Pastikan client1 bisa ping client2 dengan latency maksimal 25 ms dan packet loss hingga 5%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25, ""max_packet_loss_pct"": 5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25.0, ""max_packet_loss_pct"": 5.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 25.0,
+  ""max_packet_loss_pct"": 5.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+44,Uji ping client2 ke client1 dengan latensi maksimal 25 ms dan packet loss maksimal 5%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25, ""max_packet_loss_pct"": 5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25.0, ""max_packet_loss_pct"": 5.0}",PASS,0.063,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 25.0,
+  ""max_packet_loss_pct"": 5.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+45,"Jaga koneksi ping dari client1 ke client2, latency maksimal 25 ms dan packet loss maksimal 5%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25, ""max_packet_loss_pct"": 5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25.0, ""max_packet_loss_pct"": 5.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 25.0,
+  ""max_packet_loss_pct"": 5.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+46,"Periksa ping antara client2 dan client1, latency maksimal 25 ms dan packet loss maksimal 5%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25, ""max_packet_loss_pct"": 5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25.0, ""max_packet_loss_pct"": 5.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 25.0,
+  ""max_packet_loss_pct"": 5.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+47,Koneksi ping dari client1 ke client2 harus memiliki latency maksimal 25 ms dan packet loss maksimal 5%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25, ""max_packet_loss_pct"": 5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25.0, ""max_packet_loss_pct"": 5.0}",PASS,0.058,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 25.0,
+  ""max_packet_loss_pct"": 5.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+48,Verifikasi ping client2 menuju client1 dengan latency maksimal 25 ms dan packet loss maksimal 5%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25, ""max_packet_loss_pct"": 5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25.0, ""max_packet_loss_pct"": 5.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 25.0,
+  ""max_packet_loss_pct"": 5.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+49,Pastikan ping dari client1 ke client2 memenuhi latensi maksimal 25 ms dan packet loss maksimal 5%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25, ""max_packet_loss_pct"": 5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25.0, ""max_packet_loss_pct"": 5.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 25.0,
+  ""max_packet_loss_pct"": 5.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+50,"Monitor ping dari client2 menuju client1, latency maksimal 25 ms dan packet loss maksimal 5%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25, ""max_packet_loss_pct"": 5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 25.0, ""max_packet_loss_pct"": 5.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 25.0,
+  ""max_packet_loss_pct"": 5.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+51,"Dari client2 ke client1, lakukan ping dengan latency maksimal 30 ms dan packet loss maksimal 0.5%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30, ""max_packet_loss_pct"": 0.5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30.0, ""max_packet_loss_pct"": 0.5}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 30.0,
+  ""max_packet_loss_pct"": 0.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+52,"Lakukan ping dari client1 menuju client2, latency tidak lebih dari 30 ms dan packet loss maksimal 0.5%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30, ""max_packet_loss_pct"": 0.5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30.0, ""max_packet_loss_pct"": 0.5}",PASS,0.053,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 30.0,
+  ""max_packet_loss_pct"": 0.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+53,Pastikan client2 bisa ping client1 dengan latency maksimal 30 ms dan packet loss hingga 0.5%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30, ""max_packet_loss_pct"": 0.5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30.0, ""max_packet_loss_pct"": 0.5}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 30.0,
+  ""max_packet_loss_pct"": 0.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+54,Uji ping client1 ke client2 dengan latensi maksimal 30 ms dan packet loss maksimal 0.5%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30, ""max_packet_loss_pct"": 0.5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30.0, ""max_packet_loss_pct"": 0.5}",PASS,0.053,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 30.0,
+  ""max_packet_loss_pct"": 0.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+55,"Jaga koneksi ping dari client2 ke client1, latency maksimal 30 ms dan packet loss maksimal 0.5%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30, ""max_packet_loss_pct"": 0.5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30.0, ""max_packet_loss_pct"": 0.5}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 30.0,
+  ""max_packet_loss_pct"": 0.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+56,"Periksa ping antara client1 dan client2, latency maksimal 30 ms dan packet loss maksimal 0.5%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30, ""max_packet_loss_pct"": 0.5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30.0, ""max_packet_loss_pct"": 0.5}",PASS,0.058,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 30.0,
+  ""max_packet_loss_pct"": 0.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+57,Koneksi ping dari client2 ke client1 harus memiliki latency maksimal 30 ms dan packet loss maksimal 0.5%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30, ""max_packet_loss_pct"": 0.5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30.0, ""max_packet_loss_pct"": 0.5}",PASS,0.053,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 30.0,
+  ""max_packet_loss_pct"": 0.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+58,Verifikasi ping client1 menuju client2 dengan latency maksimal 30 ms dan packet loss maksimal 0.5%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30, ""max_packet_loss_pct"": 0.5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30.0, ""max_packet_loss_pct"": 0.5}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 30.0,
+  ""max_packet_loss_pct"": 0.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+59,Pastikan ping dari client2 ke client1 memenuhi latensi maksimal 30 ms dan packet loss maksimal 0.5%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30, ""max_packet_loss_pct"": 0.5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30.0, ""max_packet_loss_pct"": 0.5}",PASS,0.122,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 30.0,
+  ""max_packet_loss_pct"": 0.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+60,"Monitor ping dari client1 menuju client2, latency maksimal 30 ms dan packet loss maksimal 0.5%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30, ""max_packet_loss_pct"": 0.5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 30.0, ""max_packet_loss_pct"": 0.5}",PASS,0.095,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 30.0,
+  ""max_packet_loss_pct"": 0.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+61,"Dari client1 ke client2, lakukan ping dengan latency maksimal 40 ms dan packet loss maksimal 1.5%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40, ""max_packet_loss_pct"": 1.5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40.0, ""max_packet_loss_pct"": 1.5}",PASS,0.057,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 40.0,
+  ""max_packet_loss_pct"": 1.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+62,"Lakukan ping dari client2 menuju client1, latency tidak lebih dari 40 ms dan packet loss maksimal 1.5%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40, ""max_packet_loss_pct"": 1.5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40.0, ""max_packet_loss_pct"": 1.5}",PASS,0.053,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 40.0,
+  ""max_packet_loss_pct"": 1.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+63,Pastikan client1 bisa ping client2 dengan latency maksimal 40 ms dan packet loss hingga 1.5%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40, ""max_packet_loss_pct"": 1.5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40.0, ""max_packet_loss_pct"": 1.5}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 40.0,
+  ""max_packet_loss_pct"": 1.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+64,Uji ping client2 ke client1 dengan latensi maksimal 40 ms dan packet loss maksimal 1.5%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40, ""max_packet_loss_pct"": 1.5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40.0, ""max_packet_loss_pct"": 1.5}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 40.0,
+  ""max_packet_loss_pct"": 1.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+65,"Jaga koneksi ping dari client1 ke client2, latency maksimal 40 ms dan packet loss maksimal 1.5%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40, ""max_packet_loss_pct"": 1.5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40.0, ""max_packet_loss_pct"": 1.5}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 40.0,
+  ""max_packet_loss_pct"": 1.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+66,"Periksa ping antara client2 dan client1, latency maksimal 40 ms dan packet loss maksimal 1.5%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40, ""max_packet_loss_pct"": 1.5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40.0, ""max_packet_loss_pct"": 1.5}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 40.0,
+  ""max_packet_loss_pct"": 1.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+67,Koneksi ping dari client1 ke client2 harus memiliki latency maksimal 40 ms dan packet loss maksimal 1.5%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40, ""max_packet_loss_pct"": 1.5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40.0, ""max_packet_loss_pct"": 1.5}",PASS,0.053,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 40.0,
+  ""max_packet_loss_pct"": 1.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+68,Verifikasi ping client2 menuju client1 dengan latency maksimal 40 ms dan packet loss maksimal 1.5%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40, ""max_packet_loss_pct"": 1.5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40.0, ""max_packet_loss_pct"": 1.5}",PASS,0.053,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 40.0,
+  ""max_packet_loss_pct"": 1.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+69,Pastikan ping dari client1 ke client2 memenuhi latensi maksimal 40 ms dan packet loss maksimal 1.5%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40, ""max_packet_loss_pct"": 1.5}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40.0, ""max_packet_loss_pct"": 1.5}",PASS,0.053,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 40.0,
+  ""max_packet_loss_pct"": 1.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+70,"Monitor ping dari client2 menuju client1, latency maksimal 40 ms dan packet loss maksimal 1.5%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40, ""max_packet_loss_pct"": 1.5}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 40.0, ""max_packet_loss_pct"": 1.5}",PASS,0.058,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 40.0,
+  ""max_packet_loss_pct"": 1.5
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+71,"Dari client2 ke client1, lakukan ping dengan latency maksimal 50 ms dan packet loss maksimal 10%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50, ""max_packet_loss_pct"": 10}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50.0, ""max_packet_loss_pct"": 10.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 50.0,
+  ""max_packet_loss_pct"": 10.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+72,"Lakukan ping dari client1 menuju client2, latency tidak lebih dari 50 ms dan packet loss maksimal 10%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50, ""max_packet_loss_pct"": 10}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50.0, ""max_packet_loss_pct"": 10.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 50.0,
+  ""max_packet_loss_pct"": 10.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+73,Pastikan client2 bisa ping client1 dengan latency maksimal 50 ms dan packet loss hingga 10%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50, ""max_packet_loss_pct"": 10}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50.0, ""max_packet_loss_pct"": 10.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 50.0,
+  ""max_packet_loss_pct"": 10.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+74,Uji ping client1 ke client2 dengan latensi maksimal 50 ms dan packet loss maksimal 10%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50, ""max_packet_loss_pct"": 10}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50.0, ""max_packet_loss_pct"": 10.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 50.0,
+  ""max_packet_loss_pct"": 10.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+75,"Jaga koneksi ping dari client2 ke client1, latency maksimal 50 ms dan packet loss maksimal 10%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50, ""max_packet_loss_pct"": 10}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50.0, ""max_packet_loss_pct"": 10.0}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 50.0,
+  ""max_packet_loss_pct"": 10.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+76,"Periksa ping antara client1 dan client2, latency maksimal 50 ms dan packet loss maksimal 10%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50, ""max_packet_loss_pct"": 10}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50.0, ""max_packet_loss_pct"": 10.0}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 50.0,
+  ""max_packet_loss_pct"": 10.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+77,Koneksi ping dari client2 ke client1 harus memiliki latency maksimal 50 ms dan packet loss maksimal 10%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50, ""max_packet_loss_pct"": 10}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50.0, ""max_packet_loss_pct"": 10.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 50.0,
+  ""max_packet_loss_pct"": 10.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+78,Verifikasi ping client1 menuju client2 dengan latency maksimal 50 ms dan packet loss maksimal 10%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50, ""max_packet_loss_pct"": 10}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50.0, ""max_packet_loss_pct"": 10.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 50.0,
+  ""max_packet_loss_pct"": 10.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+79,Pastikan ping dari client2 ke client1 memenuhi latensi maksimal 50 ms dan packet loss maksimal 10%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50, ""max_packet_loss_pct"": 10}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50.0, ""max_packet_loss_pct"": 10.0}",PASS,0.058,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 50.0,
+  ""max_packet_loss_pct"": 10.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+80,"Monitor ping dari client1 menuju client2, latency maksimal 50 ms dan packet loss maksimal 10%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50, ""max_packet_loss_pct"": 10}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 50.0, ""max_packet_loss_pct"": 10.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 50.0,
+  ""max_packet_loss_pct"": 10.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+81,"Dari client1 ke client2, lakukan ping dengan latency maksimal 75 ms dan packet loss maksimal 15%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75, ""max_packet_loss_pct"": 15}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75.0, ""max_packet_loss_pct"": 15.0}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 75.0,
+  ""max_packet_loss_pct"": 15.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+82,"Lakukan ping dari client2 menuju client1, latency tidak lebih dari 75 ms dan packet loss maksimal 15%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75, ""max_packet_loss_pct"": 15}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75.0, ""max_packet_loss_pct"": 15.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 75.0,
+  ""max_packet_loss_pct"": 15.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+83,Pastikan client1 bisa ping client2 dengan latency maksimal 75 ms dan packet loss hingga 15%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75, ""max_packet_loss_pct"": 15}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75.0, ""max_packet_loss_pct"": 15.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 75.0,
+  ""max_packet_loss_pct"": 15.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+84,Uji ping client2 ke client1 dengan latensi maksimal 75 ms dan packet loss maksimal 15%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75, ""max_packet_loss_pct"": 15}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75.0, ""max_packet_loss_pct"": 15.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 75.0,
+  ""max_packet_loss_pct"": 15.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+85,"Jaga koneksi ping dari client1 ke client2, latency maksimal 75 ms dan packet loss maksimal 15%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75, ""max_packet_loss_pct"": 15}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75.0, ""max_packet_loss_pct"": 15.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 75.0,
+  ""max_packet_loss_pct"": 15.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+86,"Periksa ping antara client2 dan client1, latency maksimal 75 ms dan packet loss maksimal 15%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75, ""max_packet_loss_pct"": 15}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75.0, ""max_packet_loss_pct"": 15.0}",PASS,0.056,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 75.0,
+  ""max_packet_loss_pct"": 15.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+87,Koneksi ping dari client1 ke client2 harus memiliki latency maksimal 75 ms dan packet loss maksimal 15%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75, ""max_packet_loss_pct"": 15}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75.0, ""max_packet_loss_pct"": 15.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 75.0,
+  ""max_packet_loss_pct"": 15.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+88,Verifikasi ping client2 menuju client1 dengan latency maksimal 75 ms dan packet loss maksimal 15%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75, ""max_packet_loss_pct"": 15}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75.0, ""max_packet_loss_pct"": 15.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 75.0,
+  ""max_packet_loss_pct"": 15.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+89,Pastikan ping dari client1 ke client2 memenuhi latensi maksimal 75 ms dan packet loss maksimal 15%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75, ""max_packet_loss_pct"": 15}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75.0, ""max_packet_loss_pct"": 15.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 75.0,
+  ""max_packet_loss_pct"": 15.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+90,"Monitor ping dari client2 menuju client1, latency maksimal 75 ms dan packet loss maksimal 15%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75, ""max_packet_loss_pct"": 15}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 75.0, ""max_packet_loss_pct"": 15.0}",PASS,0.053,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 75.0,
+  ""max_packet_loss_pct"": 15.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+91,"Dari client2 ke client1, lakukan ping dengan latency maksimal 100 ms dan packet loss maksimal 20%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100, ""max_packet_loss_pct"": 20}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100.0, ""max_packet_loss_pct"": 20.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 100.0,
+  ""max_packet_loss_pct"": 20.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+92,"Lakukan ping dari client1 menuju client2, latency tidak lebih dari 100 ms dan packet loss maksimal 20%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100, ""max_packet_loss_pct"": 20}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100.0, ""max_packet_loss_pct"": 20.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 100.0,
+  ""max_packet_loss_pct"": 20.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+93,Pastikan client2 bisa ping client1 dengan latency maksimal 100 ms dan packet loss hingga 20%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100, ""max_packet_loss_pct"": 20}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100.0, ""max_packet_loss_pct"": 20.0}",PASS,0.061,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 100.0,
+  ""max_packet_loss_pct"": 20.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+94,Uji ping client1 ke client2 dengan latensi maksimal 100 ms dan packet loss maksimal 20%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100, ""max_packet_loss_pct"": 20}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100.0, ""max_packet_loss_pct"": 20.0}",PASS,0.057,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 100.0,
+  ""max_packet_loss_pct"": 20.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+95,"Jaga koneksi ping dari client2 ke client1, latency maksimal 100 ms dan packet loss maksimal 20%.","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100, ""max_packet_loss_pct"": 20}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100.0, ""max_packet_loss_pct"": 20.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 100.0,
+  ""max_packet_loss_pct"": 20.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+96,"Periksa ping antara client1 dan client2, latency maksimal 100 ms dan packet loss maksimal 20%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100, ""max_packet_loss_pct"": 20}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100.0, ""max_packet_loss_pct"": 20.0}",PASS,0.055,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 100.0,
+  ""max_packet_loss_pct"": 20.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+97,Koneksi ping dari client2 ke client1 harus memiliki latency maksimal 100 ms dan packet loss maksimal 20%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100, ""max_packet_loss_pct"": 20}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100.0, ""max_packet_loss_pct"": 20.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 100.0,
+  ""max_packet_loss_pct"": 20.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+98,Verifikasi ping client1 menuju client2 dengan latency maksimal 100 ms dan packet loss maksimal 20%.,"{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100, ""max_packet_loss_pct"": 20}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100.0, ""max_packet_loss_pct"": 20.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 100.0,
+  ""max_packet_loss_pct"": 20.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+99,Pastikan ping dari client2 ke client1 memenuhi latensi maksimal 100 ms dan packet loss maksimal 20%.,"{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100, ""max_packet_loss_pct"": 20}","{""source"": ""client2"", ""destination"": ""client1"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100.0, ""max_packet_loss_pct"": 20.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client2"",
+  ""destination"": ""client1"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 100.0,
+  ""max_packet_loss_pct"": 20.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"
+100,"Monitor ping dari client1 menuju client2, latency maksimal 100 ms dan packet loss maksimal 20%.","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100, ""max_packet_loss_pct"": 20}","{""source"": ""client1"", ""destination"": ""client2"", ""protocol"": ""ICMP"", ""required_reachability"": true, ""max_avg_rtt_ms"": 100.0, ""max_packet_loss_pct"": 20.0}",PASS,0.054,"=== RULE-BASED INTENT ===
+Masukkan instruksi jaringan:
+> 
+=== INTENT HASIL LLAMA ===
+{
+  ""source"": ""client1"",
+  ""destination"": ""client2"",
+  ""protocol"": ""ICMP"",
+  ""required_reachability"": true,
+  ""max_avg_rtt_ms"": 100.0,
+  ""max_packet_loss_pct"": 20.0
+}
+STATUS: VALID
+Tersimpan: llm_sla_intent.json
+"

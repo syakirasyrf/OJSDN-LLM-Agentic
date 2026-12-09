@@ -1,0 +1,80 @@
+=== OJAN NETWORKX VERIFIER ===
+LINK leaf1 <-> spine1: UP
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: PASS
+Reachability: PASS
+STATE: HEALTHY
+REKOMENDASI: Tidak perlu perubahan konfigurasi
+Data tersimpan: hasil_agent_networkx.csv
+
+FAULT INJECTION: prefix
+=== OJAN NETWORKX VERIFIER ===
+LINK leaf1 <-> spine1: UP
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: FAIL
+Reachability: FAIL
+STATE: VIOLATION
+REKOMENDASI: Investigasi penyebab sebelum rollback
+Data tersimpan: hasil_agent_networkx.csv
+
+
+PLAY [BGP Automatic Recovery] **************************************************
+
+TASK [Periksa konfigurasi BGP] *************************************************
+ok: [localhost]
+
+TASK [Pulihkan prefix BGP] *****************************************************
+changed: [localhost]
+
+TASK [Periksa konfigurasi akhir] ***********************************************
+ok: [localhost]
+
+TASK [Validasi prefix BGP] *****************************************************
+ok: [localhost] => {
+    "changed": false,
+    "msg": "All assertions passed"
+}
+
+PLAY RECAP *********************************************************************
+localhost                  : ok=4    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+ROOT CAUSE: prefix
+AUTOMATIC RECOVERY: prefix
+=== OJAN NETWORKX VERIFIER ===
+LINK leaf1 <-> spine1: UP
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: PASS
+Reachability: PASS
+STATE: HEALTHY
+REKOMENDASI: Tidak perlu perubahan konfigurasi
+Data tersimpan: hasil_agent_networkx.csv
+
+Detection time: 3.971 s
+Rollback time: 2.071 s
+Verification time: 4.054 s
+Total recovery time: 10.096 s
+Automatic rollback: True
+Recovery: True
+DYNAMIC ROLLBACK: PASS
+[WARNING]: Host 'localhost' is using the discovered Python interpreter at '/usr/bin/python3.14', but future installation of another Python interpreter could cause a different interpreter to be discovered. See https://docs.ansible.com/ansible-core/2.20/reference_appendices/interpreter_discovery.html for more information.

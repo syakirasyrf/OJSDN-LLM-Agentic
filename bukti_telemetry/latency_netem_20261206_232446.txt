@@ -1,0 +1,56 @@
+qdisc noqueue 0: root refcnt 2 
+=== KONDISI NORMAL ===
+PING 192.168.20.10 (192.168.20.10): 56 data bytes
+64 bytes from 192.168.20.10: seq=0 ttl=61 time=0.241 ms
+64 bytes from 192.168.20.10: seq=1 ttl=61 time=0.223 ms
+64 bytes from 192.168.20.10: seq=2 ttl=61 time=0.344 ms
+64 bytes from 192.168.20.10: seq=3 ttl=61 time=0.292 ms
+64 bytes from 192.168.20.10: seq=4 ttl=61 time=0.242 ms
+
+--- 192.168.20.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.223/0.268/0.344 ms
+=== DELAY 50 ms ===
+PING 192.168.20.10 (192.168.20.10): 56 data bytes
+64 bytes from 192.168.20.10: seq=0 ttl=61 time=50.641 ms
+64 bytes from 192.168.20.10: seq=1 ttl=61 time=50.652 ms
+64 bytes from 192.168.20.10: seq=2 ttl=61 time=50.573 ms
+64 bytes from 192.168.20.10: seq=3 ttl=61 time=50.781 ms
+64 bytes from 192.168.20.10: seq=4 ttl=61 time=50.326 ms
+
+--- 192.168.20.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 50.326/50.594/50.781 ms
+=== DELAY 75 ms ===
+PING 192.168.20.10 (192.168.20.10): 56 data bytes
+64 bytes from 192.168.20.10: seq=0 ttl=61 time=75.480 ms
+64 bytes from 192.168.20.10: seq=1 ttl=61 time=75.390 ms
+64 bytes from 192.168.20.10: seq=2 ttl=61 time=75.533 ms
+64 bytes from 192.168.20.10: seq=3 ttl=61 time=75.893 ms
+64 bytes from 192.168.20.10: seq=4 ttl=61 time=75.744 ms
+
+--- 192.168.20.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 75.390/75.608/75.893 ms
+=== DELAY 100 ms ===
+PING 192.168.20.10 (192.168.20.10): 56 data bytes
+64 bytes from 192.168.20.10: seq=0 ttl=61 time=101.043 ms
+64 bytes from 192.168.20.10: seq=1 ttl=61 time=100.686 ms
+64 bytes from 192.168.20.10: seq=2 ttl=61 time=100.770 ms
+64 bytes from 192.168.20.10: seq=3 ttl=61 time=100.608 ms
+64 bytes from 192.168.20.10: seq=4 ttl=61 time=100.620 ms
+
+--- 192.168.20.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 100.608/100.745/101.043 ms
+=== PEMULIHAN KONDISI NORMAL ===
+PING 192.168.20.10 (192.168.20.10): 56 data bytes
+64 bytes from 192.168.20.10: seq=0 ttl=61 time=0.538 ms
+64 bytes from 192.168.20.10: seq=1 ttl=61 time=0.135 ms
+64 bytes from 192.168.20.10: seq=2 ttl=61 time=0.281 ms
+64 bytes from 192.168.20.10: seq=3 ttl=61 time=0.356 ms
+64 bytes from 192.168.20.10: seq=4 ttl=61 time=0.274 ms
+
+--- 192.168.20.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.135/0.316/0.538 ms

@@ -1,0 +1,13 @@
+timestamp,router,total_peers,established_peers,eth1_status,eth2_status
+2026-11-11T17:08:32.011,spine1,2,2,up,up
+2026-11-11T17:08:32.494,spine2,2,2,up,up
+2026-11-11T17:08:32.934,leaf1,2,2,up,up
+2026-11-11T17:08:33.604,leaf2,2,2,up,up
+2026-11-11T17:08:36.117,spine1,2,2,up,up
+2026-11-11T17:08:36.675,spine2,2,2,up,up
+2026-11-11T17:08:37.319,leaf1,2,2,up,up
+2026-11-11T17:08:37.978,leaf2,2,2,up,up
+2026-11-11T17:08:40.622,spine1,2,2,up,up
+2026-11-11T17:08:41.328,spine2,2,2,up,up
+2026-11-11T17:08:41.901,leaf1,2,2,up,up
+2026-11-11T17:08:42.601,leaf2,2,2,up,up

@@ -1,0 +1,143 @@
+=== INJEKSI GANGGUAN ===
+Menunggu exporter mendeteksi gangguan...
+EXPORTER: DEGRADED
+=== AKTIFKAN ROLLBACK AGENT ===
+=== DYNAMIC ROLLBACK AGENT ===
+=== OJAN NETWORKX VERIFIER ===
+LINK leaf1 <-> spine1: DOWN
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 1
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: PASS
+Reachability: PASS
+STATE: DEGRADED
+REKOMENDASI: Periksa link/BGP yang bermasalah
+Data tersimpan: hasil_agent_networkx.csv
+
+ROOT CAUSE: link
+DECISION: AUTOMATIC ROLLBACK
+=== OJAN NETWORKX VERIFIER ===
+LINK leaf1 <-> spine1: UP
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: PASS
+Reachability: PASS
+STATE: HEALTHY
+REKOMENDASI: Tidak perlu perubahan konfigurasi
+Data tersimpan: hasil_agent_networkx.csv
+
+RECOVERY: SUCCESS
+AGENT ROLLBACK: PASS
+=== OJAN NETWORKX VERIFIER ===
+LINK leaf1 <-> spine1: UP
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: PASS
+Reachability: PASS
+STATE: HEALTHY
+REKOMENDASI: Tidak perlu perubahan konfigurasi
+Data tersimpan: hasil_agent_networkx.csv
+
+MONITORING: HEALTHY
+=== OJAN NETWORKX VERIFIER ===
+LINK leaf1 <-> spine1: UP
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: PASS
+Reachability: PASS
+STATE: HEALTHY
+REKOMENDASI: Tidak perlu perubahan konfigurasi
+Data tersimpan: hasil_agent_networkx.csv
+
+MONITORING: HEALTHY
+=== OJAN NETWORKX VERIFIER ===
+LINK leaf1 <-> spine1: UP
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: PASS
+Reachability: PASS
+STATE: HEALTHY
+REKOMENDASI: Tidak perlu perubahan konfigurasi
+Data tersimpan: hasil_agent_networkx.csv
+
+MONITORING: HEALTHY
+=== OJAN NETWORKX VERIFIER ===
+LINK leaf1 <-> spine1: UP
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: PASS
+Reachability: PASS
+STATE: HEALTHY
+REKOMENDASI: Tidak perlu perubahan konfigurasi
+Data tersimpan: hasil_agent_networkx.csv
+
+MONITORING: HEALTHY
+=== OJAN NETWORKX VERIFIER ===
+LINK leaf1 <-> spine1: UP
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: PASS
+Reachability: PASS
+STATE: HEALTHY
+REKOMENDASI: Tidak perlu perubahan konfigurasi
+Data tersimpan: hasil_agent_networkx.csv
+
+MONITORING: HEALTHY
+=== OJAN NETWORKX VERIFIER ===
+LINK leaf1 <-> spine1: UP
+LINK leaf1 <-> spine2: UP
+LINK leaf2 <-> spine1: UP
+LINK leaf2 <-> spine2: UP
+
+=== HASIL ANALISIS AGENT ===
+Jalur independen: 2
+JALUR: leaf1 -> spine1 -> leaf2
+JALUR: leaf1 -> spine2 -> leaf2
+Rute BGP: PASS
+Reachability: PASS
+STATE: HEALTHY
+REKOMENDASI: Tidak perlu perubahan konfigurasi
+Data tersimpan: hasil_agent_networkx.csv
+
+MONITORING: HEALTHY
+SAFETY CLEANUP: Link UP

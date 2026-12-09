@@ -1,0 +1,19 @@
+frr defaults traditional
+log stdout
+!
+router bgp {{ asn }}
+ bgp router-id {{ router_id }}
+ no bgp ebgp-requires-policy
+{% for ip, remote_as in neighbors %}
+ neighbor {{ ip }} remote-as {{ remote_as }}
+{% endfor %}
+ !
+ address-family ipv4 unicast
+{% for ip, remote_as in neighbors %}
+  neighbor {{ ip }} activate
+{% endfor %}
+{% if prefix %}
+  network {{ prefix }}
+{% endif %}
+ exit-address-family
+!

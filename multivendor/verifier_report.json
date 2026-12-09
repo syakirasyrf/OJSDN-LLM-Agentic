@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-07T11:46:04.882847+00:00",
+  "mode": "READ_ONLY",
+  "bgp_peers": {
+    "spine1": 2,
+    "spine2": 2,
+    "leaf1": 2,
+    "leaf2": 2
+  },
+  "links": {
+    "leaf1-spine1": true,
+    "leaf1-spine2": true,
+    "leaf2-spine1": true,
+    "leaf2-spine2": true
+  },
+  "active_paths": 2,
+  "paths": [
+    [
+      "leaf1",
+      "spine1",
+      "leaf2"
+    ],
+    [
+      "leaf1",
+      "spine2",
+      "leaf2"
+    ]
+  ],
+  "reachability": true,
+  "state": "HEALTHY"
+}
